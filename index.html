@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>John Gil Javier - Personal Profile</title>
+    <style>
+    .particle {
+        position: fixed;
+        background-color: #ffffff;
+        border-radius: 50%;
+        opacity: 0.7;
+        animation: float linear infinite;
+      }
+
+      @keyframes float {
+        from { transform: translateY(0); }
+        to { transform: translateY(-100vh); }
+      }
+
+        body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #c4a38b;
+      color: #E9DAC1;
+      line-height: 1.6;
+    }
+    header {
+      background-color: #805f57;
+      color: #FFFFFF;
+      padding: 15px 0;
+      text-align: center;
+    }
+    header h1 {
+      margin-bottom: 5px;
+      font-size: 2.5em;
+    }
+
+    /* 🔹 Dual Navigation Bar Styling */
+    nav {
+      background-color: #BC8F8F;
+      display: flex;
+      justify-content: space-between; /* Left group vs Right group */
+      padding: 10px 40px; /* spacing from edges */
+    }
+    .nav-left, .nav-right {
+      display: flex;
+      gap: 20px; /* spacing between links */
+    }
+    nav a {
+      color: #FFFFFF;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s ease;
+    }
+    nav a:hover {
+      color: #4A3029;
+      text-decoration: underline;
+    }
+
+    /* Keep rest of your styles unchanged */
+    .container {
+      width: 85%;
+      max-width: 900px;
+      margin: auto;
+      overflow: hidden;
+      padding: 30px 0;
+    }
+    section {
+      background: #4A3029;
+      padding: 25px;
+      margin-bottom: 30px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    }
+    h2 {
+      color: #E9DAC1;
+      border-bottom: 2px solid #BC8F8F;
+      padding-bottom: 10px;
+      margin-top: 0;
+    }
+        
+        /* General List Styling for Hobbies/Work */
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        ul li {
+            background: #6F4E37; /* Background for list items (Coffee) */
+            margin-bottom: 10px;
+            padding: 15px;
+            border-radius: 5px;
+            border-left: 5px solid #BC8F8F; /* Accent line */
+            color: #FFFFFF; /* White text on list items */
+        }
+
+        /* Contact Link Styling - MODIFIED TO REMOVE UNDERLINE */
+        .contact a {
+            color: #FFFFFF; /* White link for contact */
+            text-decoration: none; /* <-- REMOVED UNDERLINE HERE */
+            font-weight: bold;
+            display: inline-block; /* Helps with padding */
+            padding: 5px 0;
+        }
+        .contact a:hover {
+            color: #BC8F8F;
+            text-decoration: underline; /* Add underline back on hover for feedback */
+        }
+
+        /* About Me Details Styling */
+        .details p {
+            margin: 8px 0;
+            color: #E9DAC1;
+        }
+
+        /* Image and Relationship Styles (No Gallery) */
+        .section-content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .image-group {
+            display: flex;
+            flex-wrap: wrap; /* Allows images to wrap on smaller screens */
+            gap: 15px;
+            justify-content: center;
+        }
+        .image-group img {
+            width: 100%;
+            max-width: 200px; /* Maximum width for each image */
+            height: 150px;
+            object-fit: cover;
+            border-radius: 8px;
+            border: 3px solid #BC8F8F;
+            transition: transform 0.3s ease-in-out;
+        }
+        .image-group img:hover {
+            transform: scale(2.0);
+            box-shadow: 0 0 10px rgb(255, 255, 255);
+
+        }
+        .relationship-status-text {
+            font-style: italic;
+            color: #FFC0CB; /* Soft Pink for emphasis */
+            font-weight: bold;
+            margin-top: 10px;
+            text-align: center;
+            padding: 10px;
+            background: #6F4E37;
+            border-radius: 5px;
+        }
+        .relationship-info {
+            text-align: center;
+            color: #E9DAC1;
+        }
+        .section-title {
+            color: #E9DAC1;
+            font-size: 1.1em;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        /* NEW CSS for Profile Picture */
+        #profile-picture-section {
+            text-align: center;
+            padding: 20px 0;
+            background-color: #6F4E37; /* Match body background for separation */
+            margin-bottom: 0px; /* Reduce gap before the container */
+            box-shadow: none; /* Remove section box shadow */
+        }
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%; /* Makes it round */
+            object-fit: cover;
+            border: 5px solid #BC8F8F; /* Accent border */
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+            display: block; /* Center the image */
+            margin: 0 auto; /* Center the image */
+        }
+        /* End NEW CSS */
+
+    </style>
+</head>
+<body>
+
+    <header>
+    <h1>John Gil Javier</h1>
+    <p>BSIT Student & Future IT Professional</p>
+  </header>
+
+  <!-- 🔹 Dual Navigation Bar -->
+ <nav>
+  <div class="nav-left">
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#hobbies">Hobbies</a>
+    <!-- New link to Resume page -->
+    <a href="resume.html">Resume</a>
+  </div>
+  <div class="nav-right">
+    <a href="#work">Work & Skills</a>
+    <a href="#relationship">Relationship</a>
+    <!-- New link to Canvas page -->
+    <a href="cartoon.html">Canvas</a>
+  </div>
+</nav>
+
+
+
+  <section id="profile-picture-section">
+    <img src="pics/profile.png" alt="John Gil Javier Profile Picture" class="profile-img">
+  </section>
+
+    <div class="container">
+
+        <section id="about">
+            <h2> About Me</h2>
+            <div class="details"> 
+                <p> Welcome to my corner of the web! tech enthusiast, and lifelong learner.</p>
+                <p><strong>Age:</strong> 21 Years Old</p>
+                <p><strong>Course:</strong> BSIT 3rd Year</p>
+                <p><strong>School:</strong> San Sebastian College - Recoletos de Cavite (SSCRdC)</p>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2> Contact Information</h2>
+            <div class="contact">
+                <p><a href="https://www.facebook.com/share/1DtesDxPaZ/">FACEBOOK</a></p>
+                <p><a href="https://www.instagram.com/jilliiiiill?igsh=MTl0dHpsNW0yYzZmNQ==">INSTAGRAM</a></p>
+                <p><a href="mailto:s.john.javier@sscr.edu">GMAIL</a></p>
+            </div>
+        </section>
+
+        <section id="hobbies">
+            <h2> Hobbies</h2>
+            <div class="section-content">
+                <ul>
+                    <li>I love playing both basketball and billiards in my free time.</li>
+                    
+                </ul>
+                
+                <div class="image-group">
+                    <img src="pics/teambball.png" alt="Team Basketball">
+                    <img src="pics/bball.png" alt="Team Basketball">
+                    <img src="pics/bilyar.png" alt="Billiards Play">
+                    <img src="pics/bilyar1.png" alt="Billiards Play">
+                </div>
+            </div>
+        </section>
+
+        <section id="work">
+            <h2>💼 Work & Skills</h2>
+            <div class="section-content">
+                <p class="section-title">Current Experience:</p>
+                <ul>
+                    <li>Coffeeshop Inggo: Gaining valuable work experience, including customer service, communication, and responsibility.</li>
+                
+                </ul>
+                
+                <div class="image-group">
+                    <img src="pics/kape.png" alt="Coffeeshop Inggo exterior">
+                    <img src="pics/gilinggo.png" alt="Coffeeshop Inggo interior">
+                    <img src="pics/inggo.png" alt="Coffeeshop Inggo barista">
+                </div>
+            </div>
+        </section>
+
+    
+        <section id="relationship">
+            <h2>Relationship</h2>
+            <div class="section-content">
+                <div class="relationship-info">
+                    <p class="relationship-status-text">
+                        Status: Happily in a relationship with Kylle Jasen Punongbayan.
+                    </p>
+                    <p>She is a source of great support and motivation in my academic journey.</p>
+                </div>
+
+                <div class="image-group">
+                    <img src="pics/gf.png" alt="John and girlfriend 1">
+                    <img src="pics/gf1.png" alt="John and girlfriend 2">
+                    <img src="pics/gf2.png" alt="John and girlfriend 3">
+                </div>
+            </div>
+        </section>
+
+    </div>
+<script>
+  for (let i = 0; i < 25; i++) {
+        const particle = document.createElement('div');
+        particle.classList.add('particle');
+        const size = Math.random() * 6 + 4;
+        particle.style.width = `${size}px`;
+        particle.style.height = `${size}px`;
+        particle.style.left = `${Math.random() * 100}%`;
+        particle.style.top = `${Math.random() * 100}%`;
+        particle.style.animationDuration = `${8 + Math.random() * 10}s`;
+        document.body.appendChild(particle);
+      }
+    </script>
+
+</body>
+</html>
